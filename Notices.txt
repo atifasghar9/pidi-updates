@@ -1,0 +1,113 @@
+pidi / S3 Desk 1.27.0 for Windows x64 and ESP32-S3-Touch-AMOLED-2.16
+
+This independent build contains the following software. The original
+authors retain their rights. The modified application is not a vendor release.
+
+The new S3 Desk desktop program, installer, firmware additions and tests
+are provided under the Apache License 2.0. The license text is included
+in Sources.zip. The software is supplied without warranty.
+
+Waveshare ESP32-S3-Touch-AMOLED-2.16 factory desktop
+https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.16/tree/dd4f388ac2744fe4abb0f7df08d87c35c09f3bf2
+Apache License 2.0 and individual component licenses. This build changes
+the partition table, the bootloader's rollback setting, the place of
+the voice prompts, the optional ui_diagnostics component, its build file and header, and
+the startup call in main.cpp. The new local USB service provides on-device
+approval, display capture and input. The update adds an authenticated TLS service for the local Wi-Fi subnet,
+changes the hostname and remembers several networks in system_status and
+the WLAN page, and increases the display DMA
+transfer size. It enables X.509 generation for a per-board keypair.
+
+The swipe navigation changes the ESP-Brookesia phone manager, app launcher and
+gesture files (Apache License 2.0) in examples/esp-idf/03_esp-brookesia, and Draw.
+
+Espressif ESP-IDF v6.1.1 and Registry components
+https://github.com/espressif/esp-idf/tree/v6.1.1
+The source bundle includes the lock file and license notices from the SDK
+and project components. Other directories inherit their upstream licenses.
+
+Espressif esptool 5.7.0 for Windows amd64 is a separate, unmodified program.
+The GPL license is installed with it. The corresponding source archive,
+esptool-source.zip, is supplied beside the installer.
+https://github.com/espressif/esptool/releases/tag/v5.7.0
+https://github.com/espressif/esptool/tree/9873d4ea12a887fdbe9e769b43c5a121401ba3c4
+
+Optional Launcher 3.1.0 by the Launcher contributors, built for the 2.16
+model. The upstream release image is unmodified. MIT license in Sources.zip.
+https://github.com/bmorcelli/Launcher/releases/tag/3.1.0
+
+Windows installer built with NSIS 3.11
+https://nsis.sourceforge.io/License
+
+Weather data in the Clock app by Open-Meteo.com, CC BY 4.0
+https://open-meteo.com/
+
+The Pidi apps, their pictures and their sounds are original work in
+examples/factory/components/PidiApps, under the Apache License 2.0.
+
+The Arabic in 99 Names is drawn with the Amiri font, and Rang uses Abril
+Fatface. Both are under the SIL Open Font License 1.1. The licenses are in
+examples/factory/components/PidiApps/assets in Sources.zip.
+
+Clock and Calculator digits use Montserrat Medium and SemiBold, SIL Open Font License 1.1. The license
+is in examples/factory/components/DeskClock/assets in Sources.zip.
+
+Quiz facts from Wikipedia (CC BY-SA 4.0), world-countries by Mohammed Le Doze
+(Open Database License 1.0) and quran-json (CC BY 4.0)
+https://en.wikipedia.org/   https://github.com/mledoze/countries
+https://github.com/risan/quran-json
+
+Radio station list by Radio Browser, public domain. Streams belong to their
+stations. https://www.radio-browser.info/
+
+Cricket scores by cricketdata.org, with your own key
+https://cricketdata.org/
+
+Planes in the air by adsb.fi, for personal use, and adsb.lol, ODbL 1.0
+https://adsb.fi/   https://adsb.lol/
+
+Airlines, airports and flight routes by Virtual Radar Server, CC0 1.0
+https://github.com/vradarserver/standing-data
+
+Map of Dubai, Sharjah and Ajman (c) OpenStreetMap contributors, ODbL 1.0,
+by Overture Maps. https://www.openstreetmap.org/copyright
+
+Countries and cities of the world map by Natural Earth, public domain
+https://www.naturalearthdata.com/
+
+Wi-Fi speed uses public LibreSpeed servers run by Clouvider and CESNET
+https://github.com/librespeed/speedtest
+
+My card draws its code with the QR Code generator library by Project Nayuki, MIT License, as part of LVGL
+https://www.nayuki.io/page/qr-code-generator-library
+
+Orbit of the space station by wheretheiss.at
+https://wheretheiss.at/
+
+Earthquakes by the U.S. Geological Survey, public domain
+https://earthquake.usgs.gov/
+
+PUBG numbers by the PUBG Developer API, with your own key
+https://developer.pubg.com/
+This app is not made or endorsed by PUBG or KRAFTON.
+
+Rocket launches by The Space Devs, Launch Library 2
+https://thespacedevs.com/
+
+The Phone app uses Apache NimBLE, Apache License 2.0. This product includes
+software developed at The Apache Software Foundation. Portions of it were
+developed at Runtime Inc..
+https://github.com/apache/mynewt-nimble
+
+Word Guess picks its words from SCOWL, by way of wordlist-english 1.2.1, and
+leaves out those in Shutterstock's list of bad words (CC BY 4.0). SCOWL is
+Copyright 2000-2016 by Kevin Atkinson. Permission to use, copy, modify,
+distribute and sell these word lists, the associated scripts, the output
+created from the scripts, and its documentation for any purpose is hereby
+granted without fee, provided that the above copyright notice appears in all
+copies and that both that copyright notice and this permission notice appear
+in supporting documentation. Kevin Atkinson makes no representations about
+the suitability of this array for any purpose. It is provided "as is" without
+express or implied warranty. The full notices of its sources are in
+notices/SCOWL-Copyright.txt in Sources.zip.
+http://wordlist.aspell.net/
