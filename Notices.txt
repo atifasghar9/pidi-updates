@@ -1,4 +1,4 @@
-pidi / S3 Desk 1.27.0 for Windows x64 and ESP32-S3-Touch-AMOLED-2.16
+pidi / S3 Desk 1.29.0 for Windows x64 and ESP32-S3-Touch-AMOLED-2.16
 
 This independent build contains the following software. The original
 authors retain their rights. The modified application is not a vendor release.
@@ -59,9 +59,6 @@ https://github.com/risan/quran-json
 
 Radio station list by Radio Browser, public domain. Streams belong to their
 stations. https://www.radio-browser.info/
-
-Cricket scores by cricketdata.org, with your own key
-https://cricketdata.org/
 
 Planes in the air by adsb.fi, for personal use, and adsb.lol, ODbL 1.0
 https://adsb.fi/   https://adsb.lol/
